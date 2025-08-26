@@ -1,0 +1,1797 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AgroForestry Consulting Tech — Aménagements agroforestiers, pépinières, reboisement & conseil</title>
+  <meta name="description" content="AgroForestry Consulting Tech : aménagements agroforestiers, pépinières fruitières, plantations, reboisement et conseil. WhatsApp : +229 64 84 86 84 — Email : agroforestryConsulting@gmail.com" />
+  <meta property="og:title" content="AgroForestry Consulting Tech" />
+  <meta property="og:description" content="Aménagements agroforestiers, pépinières, plantations, reboisement et conseil au Bénin." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta name="theme-color" content="#4a7c59" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #4a7c59;
+      --primary-dark: #3a6355;
+      --primary-light: #8a9a5b;
+      --accent: #c8ad8d;
+      --primary-bg: #f8f9f8;
+      --text: #2d3e40;
+      --text-light: #6d7875;
+      --background: #fafdf8;
+      --surface: #ffffff;
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      --shadow-hover: 0 12px 30px rgba(0, 0, 0, 0.1);
+      --radius: 16px;
+      --transition: all 0.3s ease;
+      --header-height: 80px;
+      --section-spacing: 6rem;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      background-color: var(--background);
+      color: var(--text);
+      line-height: 1.6;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, h5 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .display-font {
+      font-family: 'Playfair Display', serif;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    a:hover {
+      color: var(--primary-light);
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .container {
+      width: min(1320px, 92%);
+      margin-inline: auto;
+    }
+
+    .section-spacing {
+      padding: var(--section-spacing) 0;
+    }
+
+    /* Header & Navigation */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background-color: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+      height: var(--header-height);
+      transition: var(--transition);
+    }
+
+    header.scrolled {
+      height: 70px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--primary);
+    }
+
+    .logo {
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 800;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .logo::before {
+      content: '';
+      position: absolute;
+      top: -10px;
+      left: -10px;
+      width: 20px;
+      height: 20px;
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 50%;
+    }
+
+    .logo::after {
+      content: '';
+      position: absolute;
+      bottom: -15px;
+      right: -15px;
+      width: 30px;
+      height: 30px;
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 50%;
+    }
+
+    header.scrolled .logo {
+      width: 40px;
+      height: 40px;
+    }
+
+    .brand-sub {
+      display: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-weight: 500;
+      position: relative;
+      /* padding: 0.5rem 0; */
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background-color: var(--primary);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--text);
+      z-index: 1001;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.875rem 1.75rem;
+      border-radius: 50px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+      border: none;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+      transition: 0.5s;
+    }
+
+    .btn:hover::before {
+      left: 100%;
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: white;
+      box-shadow: var(--shadow);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-dark);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--primary);
+      border: 2px solid var(--primary);
+      padding: 10px;
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--primary);
+      color: white;
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .btn-accent {
+      background-color: var(--accent);
+      color: var(--text);
+      box-shadow: var(--shadow);
+    }
+
+    .btn-accent:hover {
+      background-color: var(--primary-light);
+      color: white;
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: calc(var(--header-height) + 2rem) 0 4rem;
+      overflow: hidden;
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: white;
+      text-align: center;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 150px;
+      background: linear-gradient(to top, var(--background), transparent);
+      z-index: 1;
+    }
+
+    .hero-content {
+      max-width: 800px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: var(--accent);
+      color: var(--text);
+      padding: 0.5rem 1.25rem;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-content h1 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      line-height: 1.2;
+      margin-bottom: 1.5rem;
+      color: white;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .hero-content p {
+      font-size: 1.15rem;
+      margin-bottom: 2.5rem;
+      opacity: 0.9;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    .kpi {
+      background-color: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      padding: 1.5rem;
+      border-radius: var(--radius);
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      transition: var(--transition);
+    }
+
+    .kpi:hover {
+      transform: translateY(-5px);
+      background-color: rgba(255, 255, 255, 0.15);
+    }
+
+    .kpi strong {
+      display: block;
+      font-size: 2rem;
+      color: white;
+      margin-bottom: 0.5rem;
+    }
+
+    .kpi span {
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+
+    /* Sections */
+    section {
+      padding: var(--section-spacing) 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 4rem;
+    }
+
+    .section-header h2 {
+      font-size: 2.75rem;
+      color: var(--primary-dark);
+      margin-bottom: 1.25rem;
+      position: relative;
+      display: inline-block;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .section-header h2::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 4px;
+      background-color: var(--accent);
+      border-radius: 2px;
+    }
+
+    .section-header p {
+      font-size: 1.15rem;
+      color: var(--text-light);
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    /* Services Section - Carousel */
+    .services-container {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2.5rem;
+    }
+
+    .service-card {
+      background-color: var(--surface);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      height: 500px;
+      display: flex;
+      flex-direction: column;
+      scroll-snap-align: start;
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .service-image {
+      height: 200px;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+
+    .service-image::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 50%;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent);
+    }
+
+    .service-content {
+      height: 77%;  
+      padding: 1.75rem;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-tag {
+      display: inline-block;
+      background-color: var(--primary-bg);
+      color: var(--primary);
+      padding: 0.4rem 0.8rem;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .service-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 0.75rem;
+      color: var(--primary-dark);
+    }
+
+    .service-card p {
+      color: var(--text-light);
+      margin-bottom: 1.5rem;
+      flex-grow: 1;
+    }
+
+    .service-link {
+      display: inline-flex;
+      align-items: center;
+      color: var(--primary);
+      font-weight: 600;
+      margin-top: auto;
+    }
+
+    .service-link i {
+      transition: var(--transition);
+    }
+
+    .service-link:hover i {
+      transform: translateX(5px);
+    }
+
+    /* Catalog Section - Pinterest/Masonry Style */
+    .catalog-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+      margin-bottom: 3rem;
+    }
+
+    .search-input {
+      flex: 1;
+      min-width: 250px;
+      padding: 0.875rem 1.25rem;
+      border: 2px solid #e0e0e0;
+      border-radius: 50px;
+      font-family: inherit;
+      font-size: 1rem;
+      transition: var(--transition);
+      background: var(--surface);
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(74, 124, 89, 0.2);
+    }
+
+    .category-select {
+      padding: 0.875rem 1.25rem;
+      border: 2px solid #e0e0e0;
+      border-radius: 50px;
+      font-family: inherit;
+      font-size: 1rem;
+      background-color: var(--surface);
+      transition: var(--transition);
+    }
+
+    .category-select:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(74, 124, 89, 0.2);
+    }
+
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .plant-card {
+      height:fit-content;     
+      background-color: var(--surface);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .plant-card:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .plant-image {
+      width: 100%;
+      background-size: cover;
+      background-position: center;
+      transition: transform 0.5s ease;
+    }
+
+    .plant-card:hover .plant-image {
+      transform: scale(1.05);
+    }
+
+    .plant-content {
+      padding: 1.5rem;
+    }
+
+    .plant-category {
+      display: inline-block;
+      background-color: var(--primary-bg);
+      color: var(--primary);
+      padding: 0.4rem 0.8rem;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+
+    .plant-card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 0.5rem;
+      color: var(--primary-dark);
+    }
+
+    .plant-latin {
+      color: var(--text-light);
+      font-style: italic;
+      margin-bottom: 1rem;
+      font-size: 0.9rem;
+    }
+
+    .plant-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Realisations Section */
+    .realisations-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    .project-card {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      height: 300px;
+      transition: var(--transition);
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .project-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: var(--transition);
+    }
+
+    .project-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+      padding: 2rem 1.5rem 1.5rem;
+      color: white;
+      transform: translateY(10px);
+      opacity: 0;
+      transition: var(--transition);
+    }
+
+    .project-card:hover .project-overlay {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    .project-card:hover .project-image {
+      transform: scale(1.05);
+    }
+
+    .project-title {
+      font-size: 1.3rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .project-desc {
+      font-size: 0.9rem;
+  opacity: 0.9;
+    }
+
+    /* About Section */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .about-image {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      height: 450px;
+      background: url('https://www.agro-ft.at/wp-content/uploads/2023/07/Efficiency-Booster-300x300.jpg') center/cover no-repeat;
+      transition: var(--transition);
+    }
+
+    .about-image:hover {
+      transform: scale(1.02);
+    }
+
+    .about-content h2 {
+      font-size: 2.5rem;
+      color: var(--primary-dark);
+      margin-bottom: 1.5rem;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .about-content p {
+      margin-bottom: 1.5rem;
+      font-size: 1.1rem;
+    }
+
+    .about-features {
+      list-style: none;
+      margin-bottom: 2rem;
+    }
+
+    .about-features li {
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .about-features li::before {
+      content: '✓';
+      color: var(--accent);
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+
+    /* Contact Section */
+    .contact-methods {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-bottom: 4rem;
+    }
+
+    .contact-card {
+      background-color: var(--surface);
+      border-radius: var(--radius);
+      padding: 2.5rem 2rem;
+      text-align: center;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+    }
+
+    .contact-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .contact-icon {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background-color: var(--primary-bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.75rem;
+      color: var(--primary);
+      margin: 0 auto 1.5rem;
+      transition: var(--transition);
+    }
+
+    .contact-card:hover .contact-icon {
+      background-color: var(--primary);
+      color: white;
+      transform: scale(1.1);
+    }
+
+    .contact-card h3 {
+      margin-bottom: 0.75rem;
+      color: var(--primary-dark);
+    }
+
+    .contact-form {
+      background-color: var(--surface);
+      border-radius: var(--radius);
+      padding: 3rem;
+      box-shadow: var(--shadow);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 500;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 0.875rem 1.25rem;
+      border: 2px solid #e0e0e0;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 1rem;
+      transition: var(--transition);
+      background: var(--surface);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(74, 124, 89, 0.2);
+    }
+
+    textarea.form-control {
+      min-height: 150px;
+      resize: vertical;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--primary-dark);
+      color: white;
+      padding: 5rem 0 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    footer::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 5px;
+      background: linear-gradient(90deg, var(--primary-light), var(--accent), var(--primary));
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 3rem;
+      margin-bottom: 3rem;
+    }
+
+    .footer-brand {
+      margin-bottom: 1.5rem;
+    }
+
+    .footer-logo {
+      width: 60px;
+      height: 60px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--accent), var(--primary-light));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 800;
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .footer-links h3 {
+      font-size: 1.3rem;
+      margin-bottom: 1.5rem;
+      color: white;
+    }
+
+    .footer-links ul {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.8);
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 2rem;
+      text-align: center;
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .social-links {
+      display: flex;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .social-links a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.1);
+      color: white;
+      transition: var(--transition);
+    }
+
+    .social-links a:hover {
+      background-color: var(--accent);
+      transform: translateY(-3px);
+    }
+
+    .back-to-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background-color: var(--primary);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      transition: var(--transition);
+      z-index: 99;
+      opacity: 0;
+      visibility: hidden;
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .back-to-top:hover {
+      background-color: var(--primary-dark);
+      transform: translateY(-3px);
+    }
+
+    /* Animation utilities */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Carousel specific styles */
+    .services-carousel {
+      display: none;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      -webkit-overflow-scrolling: touch;
+      gap: 1.5rem;
+      padding: 1rem 0;
+      margin: 0 -1rem;
+    }
+
+    .services-carousel::-webkit-scrollbar {
+      display: none;
+    }
+
+    .carousel-controls {
+      display: none;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .carousel-btn {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background-color: var(--primary);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: var(--transition);
+      border: none;
+    }
+
+    .carousel-btn:hover {
+      background-color: var(--primary-dark);
+    }
+
+    .carousel-dots {
+      display: none;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .carousel-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background-color: var(--primary-light);
+      opacity: 0.5;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .carousel-dot.active {
+      opacity: 1;
+      transform: scale(1.2);
+    }
+
+    /* Responsive Design */
+    @media (max-width: 1200px) {
+      :root {
+        --section-spacing: 5rem;
+      }
+    }
+
+    @media (max-width: 992px) {
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+      
+      .about-image {
+        height: 350px;
+        order: -1;
+      }
+
+      .section-header h2 {
+        font-size: 2.5rem;
+      }
+
+      /* Show carousel on tablet */
+      .services-grid {
+        display: none;
+      }
+      
+      .services-carousel {
+        display: flex;
+      }
+      
+      .service-card {
+        min-width: 300px;
+      }
+      
+      .carousel-controls {
+        display: flex;
+      }
+      
+      .carousel-dots {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 768px) {
+      :root {
+        --header-height: 70px;
+        --section-spacing: 4rem;
+      }
+
+      .nav-links {
+        position: fixed;
+        top: var(--header-height);
+        left: 0;
+        right: 0;
+        background-color: var(--surface);
+        flex-direction: column;
+        padding: 2rem;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        transform: translateY(-100%);
+        opacity: 0;
+        visibility: hidden;
+        transition: var(--transition);
+        z-index: 99;
+      }
+      
+      .nav-links.active {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+      }
+      
+      .nav-toggle {
+        display: block;
+      }
+      
+      /* .hero-buttons {
+        flex-direction: column;
+      } */
+      
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .contact-form {
+        padding: 2rem;
+      }
+      
+      .kpis {
+        grid-template-columns: 1fr;
+      }
+
+      .section-header h2 {
+        font-size: 2.25rem;
+      }
+
+      .catalog-filters {
+        flex-direction: column;
+      }
+      
+      .search-input,
+      .category-select {
+        width: 100%;
+      }
+      
+      .hero {
+        padding: calc(var(--header-height) + 1rem) 0 3rem;
+      }
+      
+      .hero-content h1 {
+        font-size: 2.25rem;
+      }
+
+      /* Ensure at least 2 columns on mobile for catalog */
+      .catalog-grid {
+        grid-template-columns: repeat(2, minmax(140px, 1fr));
+        gap: 1rem;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .section-header h2 {
+        font-size: 2rem;
+      }
+
+      .about-content h2 {
+        font-size: 2rem;
+      }
+
+      .contact-methods {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid,
+      .realisations-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-card {
+        min-width: 260px;
+      }
+    }
+
+    /* Loading animation */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .animate-fade-in {
+      animation: fadeIn 0.8s ease forwards;
+    }
+
+    /* Nature-inspired decorative elements */
+    .leaf-decoration {
+      position: absolute;
+      width: 150px;
+      height: 150px;
+      opacity: 0.03;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .leaf-1 {
+      top: 10%;
+      left: 5%;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%234a7c59'%3E%3Cpath d='M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-size: contain;
+    }
+
+    .leaf-2 {
+      bottom: 15%;
+      right: 5%;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%234a7c59'%3E%3Cpath d='M17 8C8 10 2 16 2 16s6 6 14 4c0 0 5-4 6-12-4 0-5 0-5 0z'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-size: contain;
+    }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Aller au contenu</a>
+
+  <!-- Decorative elements -->
+  <div class="leaf-decoration leaf-1"></div>
+  <div class="leaf-decoration leaf-2"></div>
+
+  <header id="header">
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">A</div>
+        <span>AgroForestry<span class="brand-sub">Consulting Tech</span></span>
+      </div>
+
+      <button class="nav-toggle" aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+      
+      <ul class="nav-links">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#catalogue">Catalogue</a></li>
+        <li><a href="#realisations">Réalisations</a></li>
+        <li><a href="#a-propos">À propos</a></li>
+        <li><a href="#contact" class="btn btn-primary">Nous contacter</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="accueil" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <span class="badge">Agroforesterie • Pépinières • Reboisement • Conseil</span>
+          <h1>Des systèmes agroforestiers performants et durables</h1>
+          <p>Aménagements agroforestiers, pépinières fruitières, plantations et reboisement — nous accompagnons particuliers, exploitations et projets territoriaux avec un conseil pragmatique et mesurable.</p>
+
+          <div class="hero-buttons">
+            <a class="btn btn-accent" href="https://wa.me/22964848684?text=Bonjour%20AgroForestry%20Consulting%20Tech%2C%20j%E2%80%99aimerais%20avoir%20des%20informations%20svp." target="_blank" rel="noopener">
+              <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+            <a class="btn btn-secondary" href="#catalogue">
+              <i class="fas fa-leaf"></i> Voir les plants
+            </a>
+          </div>
+          
+          <div class="kpis">
+            <div class="kpi">
+              <strong>15+</strong>
+              <span>Espèces en stock</span>
+            </div>
+            <div class="kpi">
+              <strong>5/5</strong>
+              <span>Satisfaction clients</span>
+            </div>
+            <div class="kpi">
+              <strong>1000000+</strong>
+              <span>Plants fournis</span>
+            </div>
+            <div class="kpi">
+              <strong>4</strong>
+              <span>Piliers d'expertise</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services section-spacing">
+      <div class="container">
+        <div class="section-header">
+          <h2>Nos Services</h2>
+          <p>Du diagnostic à la mise en terre : une chaîne de valeur complète pour sécuriser vos rendements et régénérer les sols.</p>
+        </div>
+        
+        <!-- Desktop grid view -->
+        <div class="services-grid">
+          <div class="service-card fade-in">
+            <div class="service-image" style="background-image: url('https://taca.qc.ca/wp-content/uploads/2024/02/telechargement.jpeg)"></div>
+            <div class="service-content">
+              <span class="service-tag">Conception & suivi</span>
+              <h3>Aménagements agroforestiers</h3>
+              <p>Design de systèmes résilients (haies, brise-vents, cultures associées), gestion de l'eau et des cycles de fertilité.</p>
+              <a href="#contact" class="service-link">En savoir plus <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          
+          <div class="service-card fade-in">
+            <div class="service-image" style="background-image: url('https://www.pepiniere-toulouse.com/ressources/images/lp11_7fcb_lg.jpg"></div>
+            <div class="service-content">
+              <span class="service-tag">Production certifiée</span>
+              <h3>Pépinières fruitières</h3>
+              <p>Plants sélectionnés, greffés et acclimatés pour des vergers productifs et sains.</p>
+              <a href="#contact" class="service-link">En savoir plus <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          
+          <div class="service-card fade-in">
+            <div class="service-image" style="background-image: url('https://campus-bougainville.fr/wp-content/uploads/2024/12/Agroforesterie-1.jpg"></div>
+            <div class="service-content">
+              <span class="service-tag">Exécution</span>
+              <h3>Plantations</h3>
+              <p>Mise en place clé en main de vergers et systèmes intégrés, calendrier cultural et itinéraires techniques.</p>
+              <a href="#contact" class="service-link">En savoir more <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Mobile/tablet carousel view -->
+        <div class="services-container">
+          <div class="services-carousel">
+            <div class="service-card fade-in">
+              <div class="service-image" style="background-image: url('https://taca.qc.ca/wp-content/uploads/2024/02/telechargement.jpeg"></div>
+              <div class="service-content">
+                <span class="service-tag">Conception & suivi</span>
+                <h3>Aménagements agroforestiers</h3>
+                <p>Design de systèmes résilients (haies, brise-vents, cultures associées), gestion de l'eau et des cycles de fertilité.</p>
+                <a href="#contact" class="service-link">En savoir plus <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+            
+            <div class="service-card fade-in">
+              <div class="service-image" style="background-image: url('https://www.pepiniere-toulouse.com/ressources/images/lp11_7fcb_lg.jpg"></div>
+              <div class="service-content">
+                <span class="service-tag">Production certifiée</span>
+                <h3>Pépinières fruitières</h3>
+                <p>Plants sélectionnés, greffés et acclimatés pour des vergers productifs et sains.</p>
+                <a href="#contact" class="service-link">En savoir plus <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+            
+            <div class="service-card fade-in">
+              <div class="service-image" style="background-image: url('https://campus-bougainville.fr/wp-content/uploads/2024/12/Agroforesterie-1.jpg"></div>
+              <div class="service-content">
+                <span class="service-tag">Exécution</span>
+                <h3>Plantations</h3>
+                <p>Mise en place clé en main de vergers et systèmes intégrés, calendrier cultural et itinéraires techniques.</p>
+                <a href="#contact" class="service-link">En savoir plus <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="carousel-controls">
+            <button class="carousel-btn prev-btn">
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="carousel-btn next-btn">
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+          
+          <div class="carousel-dots">
+            <div class="carousel-dot active"></div>
+            <div class="carousel-dot"></div>
+            <div class="carousel-dot"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogue" class="catalog section-spacing">
+      <div class="container">
+        <div class="section-header">
+          <h2>Catalogue de Plants</h2>
+          <p>Recherchez par nom ou filtrez par catégorie. Demandez les disponibilités et tarifs sur WhatsApp.</p>
+        </div>
+        
+        <div class="catalog-filters">
+          <input type="search" class="search-input" placeholder="Rechercher un plant (ex. teck, eucalyptus…)">
+          <select class="category-select">
+            <option value="">Toutes catégories</option>
+            <option value="fruitier">Fruitiers</option>
+            <option value="aromatique">Aromatiques & médicinales</option>
+            <option value="forestier">Forestiers</option>
+          </select>
+          <button class="btn btn-secondary" id="resetFilters">Réinitialiser</button>
+        </div>
+        
+        <div class="catalog-grid" id="catalogGrid"></div>
+      </div>
+    </section>
+
+    <section id="realisations" class="realisations section-spacing">
+      <div class="container">
+        <div class="section-header">
+          <h2>Nos Réalisations</h2>
+          <p>Découvrez quelques-uns de nos projets et actions déjà menés avec succès.</p>
+        </div>
+        
+        <div class="realisations-grid">
+          <div class="project-card fade-in">
+            <img src="https://www.lavoixdupaysan.net/wp-content/uploads/2022/04/Reboisement.jpg" alt="Projet de reboisement" class="project-image">
+            <div class="project-overlay">
+              <h3 class="project-title">Reboisement communautaire</h3>
+              <p class="project-desc">Plantation de 5000 arbres dans la région de Zagnanado</p>
+            </div>
+          </div>
+          
+          <div class="project-card fade-in">
+            <img src="data:image/jpeg;base64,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" alt="Verger agroforestier" class="project-image">
+            <div class="project-overlay">
+              <h3 class="project-title">Verger agroforestier</h3>
+              <p class="project-desc">Conception et mise en place d'un système intégré à Savalou</p>
+            </div>
+          </div>
+          
+          <div class="project-card fade-in">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa16fp4qTuGUOktYF19MReo2t0rV804CoR2w&s" alt="Pépinière moderne" class="project-image">
+            <div class="project-overlay">
+              <h3 class="project-title">Pépinière moderne</h3>
+              <p class="project-desc">Installation d'une pépinière de 10000 plants à Parakou</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="a-propos" class="about section-spacing">
+      <div class="container about-grid">
+        <div class="about-image fade-in"></div>
+        
+        <div class="about-content">
+          <h2>À propos de nous</h2>
+          <p>AgroForestry Consulting Tech accompagne la transition agroécologique par la conception de systèmes productifs et résilients. Notre approche allie sélection de plants de qualité, bonnes pratiques culturales et suivi orienté résultats.</p>
+          
+          <ul class="about-features">
+            <li>Approche scientifique et terrain</li>
+            <li>Espèces adaptées au contexte local</li>
+            <li>Transfert de compétences & formation</li>
+            <li>Engagement pour la biodiversité</li>
+            <li>Solutions durables et rentables</li>
+          </ul>
+          
+          <a href="#contact" class="btn btn-primary">Discutons de votre projet</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section-spacing">
+      <div class="container">
+        <div class="section-header">
+          <h2>Contactez-nous</h2>
+          <p>Nous sommes à votre disposition pour discuter de vos projets agroforestiers.</p>
+        </div>
+        
+        <div class="contact-methods">
+          <div class="contact-card fade-in">
+            <div class="contact-icon">
+              <i class="fab fa-whatsapp"></i>
+            </div>
+            <h3>WhatsApp</h3>
+            <p>Réponse rapide pour disponibilités et devis.</p>
+            <a href="https://wa.me/22964848684?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20vos%20services%20et%20plants." class="btn btn-primary" target="_blank">Écrire sur WhatsApp</a>
+          </div>
+          
+          <div class="contact-card fade-in">
+            <div class="contact-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <h3>Email</h3>
+            <p>Détaillez votre projet, nous répondons sous 24–48h.</p>
+            <a href="mailto:agroforestryConsulting@gmail.com?subject=Demande%20d'information%20-%20AgroForestry%20Consulting%20Tech" class="btn btn-secondary">Envoyer un email</a>
+          </div>
+          
+          <div class="contact-card fade-in">
+            <div class="contact-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <h3>Bureau</h3>
+            <p>Venez nous rencontrer pour discuter de votre projet.</p>
+            <a href="https://goo.gl/maps/example" class="btn btn-secondary" target="_blank">Voir sur la carte</a>
+          </div>
+        </div>
+        
+        <div class="contact-form fade-in">
+          <h3>Ou envoyez-nous un message</h3>
+          
+          <form id="contactForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="name">Nom complet</label>
+                <input type="text" id="name" class="form-control" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="email">Adresse email</label>
+                <input type="email" id="email" class="form-control" required>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="subject">Sujet</label>
+              <input type="text" id="subject" class="form-control" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" class="form-control" rows="5" required placeholder="Décrivez votre besoin (type de plant, quantité, localisation, délais…)"></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary">Envoyer le message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <div class="footer-logo">A</div>
+            <strong>AgroForestry Consulting Tech</strong>
+          </div>
+          <p>Experts en aménagements agroforestiers, pépinières, plantations et reboisement.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#catalogue">Catalogue</a></li>
+            <li><a href="#realisations">Réalisations</a></li>
+            <li><a href="#a-propos">À propos</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h3>Contact</h3>
+          <ul>
+            <li><i class="fab fa-whatsapp"></i> +229 64 84 86 84</li>
+            <li><i class="fas fa-envelope"></i> agroforestryConsulting@gmail.com</li>
+            <li><i class="fas fa-map-marker-alt"></i> Bénin</li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h3>Heures d'ouverture</h3>
+          <ul>
+            <li>Lun-Ven: 8h-18h</li>
+            <li>Sam: 9h-16h</li>
+            <li>Dim: Fermé</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2023 AgroForestry Consulting Tech. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="back-to-top" id="backToTop">
+    <i class="fas fa-arrow-up"></i>
+  </div>
+
+  <script>
+    // Données du catalogue avec les nouvelles plantes demandées
+    const CATALOG = [
+      { name: "Fruit miracle", latin: "Synsepalum dulcificum", category: "fruitier", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwRC7HVhorshupWc9WFupNOCzc8swvnPwYSxSZsU_3yR7ir6pQ9DML9-aMKGdmgYlonnVqa8UtFRbRub8Kq5ur7Q" },
+      { name: "Tamarinier", latin: "Tamarindus indica", category: "fruitier", image: "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQy9PH2XLDd833pVtHk1JHNVgjzn5GdbBRbygNg1almXpT5qnxARi60slNjasd8izm_3SystZIeBcJL5PNuG05a64loLjZgtC4lG-toZQ" },
+      { name: "Palmier sélectionné", latin: "Elaeis guineensis (sélection)", category: "forestier", image: "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQurWwUxVKqF33owdRkiKT4vRgAWiQCZGtNbypO1CXa2IQLIA52a_dADTj4-6JNnpaQuF5L20X8WaZEDXzdJrzHMVva-HigP6Ia-nOw5iuh" },
+      { name: "Laurier", latin: "Laurus nobilis", category: "aromatique", image: "https://cdn.futura-sciences.com/buildsv6/images/largeoriginal/8/0/f/80fcf755f5_50147371_laurier-noble.jpg" },
+      { name: "Moringa", latin: "Moringa oleifera", category: "aromatique", image: "https://jardinage.lemonde.fr/images/dossiers/2017-09/moringa-oleifera-184202.jpg" },
+      { name: "Palmier dattier", latin: "Phoenix dactylifera", category: "fruitier", image: "https://www.viriar.com/cdn/shop/products/Phoenix_dactylifera.jpg?v=1725117671" },
+      { name: "Mangue greffée", latin: "Mangifera indica", category: "fruitier", image: "https://www.cirad.fr/var/cirad/storage/images/_aliases/hero/0/8/1/3/193180-1-fre-FR/essai%20porte%20greffe%20BPL%201-3.jpg" },
+      { name: "Jambosier", latin: "Syzygium jambos", category: "fruitier", image: "https://www.exotic-plants.de/auktionsbilder/Artemisia_afra1.jpg" },
+      { name: "Cacaoyer", latin: "Theobroma cacao", category: "fruitier", image: "https://cacao.ci/wp-content/uploads/2019/02/Origine-du-cacaoyer-2.jpg" },
+      { name: "Teck", latin: "Tectona grandis", category: "forestier", image: "https://tiimg.tistatic.com/fp/1/006/406/tissue-cultured-teak-tectona-grandis-plants-594.jpg" },
+      { name: "Gmelina", latin: "Gmelina arborea", category: "forestier", image: "https://thumbs.dreamstime.com/b/fond-de-for%C3%AAt-plantacion-melina-arborea-gmelina-208101731.jpg" },
+      { name: "Eucalyptus", latin: "Eucalyptus spp.", category: "forestier", image: "https://4.imimg.com/data4/MC/II/MY-31746281/2-eucalyptus-clone-plant-500x500.jpg" }
+    ];
+
+    // Éléments DOM
+    const catalogGrid = document.getElementById('catalogGrid');
+    const searchInput = document.querySelector('.search-input');
+    const categorySelect = document.querySelector('.category-select');
+    const resetFiltersBtn = document.getElementById('resetFilters');
+    const navToggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    const backToTopBtn = document.getElementById('backToTop');
+    const contactForm = document.getElementById('contactForm');
+    const header = document.getElementById('header');
+    const servicesCarousel = document.querySelector('.services-carousel');
+    const prevBtn = document.querySelector('.prev-btn');
+    const nextBtn = document.querySelector('.next-btn');
+    const dots = document.querySelectorAll('.carousel-dot');
+
+    // Fonction pour générer une hauteur aléatoire entre 200px et 400px
+    function getRandomHeight() {
+      return Math.floor(Math.random() * (400 - 200 + 1)) + 200;
+    }
+
+    // Fonction pour générer une carte de plante
+    function plantCard(plant) {
+      const randomHeight = getRandomHeight();
+      return `
+        <div class="plant-card fade-in">
+          <div class="plant-image" style="background-image: url('${plant.image}'); height: ${randomHeight}px"></div>
+          <div class="plant-content">
+            <span class="plant-category">${plant.category}</span>
+            <h3>${plant.name}</h3>
+            <p class="plant-latin">${plant.latin}</p>
+            <div class="plant-actions">
+              <a href="https://wa.me/22964848684?text=Bonjour%2C%20je%20souhaite%20le%20plant%3A%20${encodeURIComponent(plant.name)}" class="btn btn-secondary" target="_blank">
+                <i class="fab fa-whatsapp"></i> Demander
+              </a>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // Fonction pour afficher les plantes
+    function renderPlants() {
+      const searchText = searchInput.value.trim().toLowerCase();
+      const selectedCategory = categorySelect.value;
+      
+      const filteredPlants = CATALOG.filter(plant => {
+        const matchesSearch = plant.name.toLowerCase().includes(searchText) || 
+                             plant.latin.toLowerCase().includes(searchText);
+        const matchesCategory = selectedCategory === '' || plant.category === selectedCategory;
+        return matchesSearch && matchesCategory;
+      });
+      
+      catalogGrid.innerHTML = filteredPlants.map(plantCard).join('');
+      
+      // Trigger animation for new elements
+      setTimeout(() => {
+        document.querySelectorAll('.plant-card.fade-in').forEach(card => {
+          const cardTop = card.getBoundingClientRect().top;
+          const isVisible = (cardTop < window.innerHeight - 100);
+          if (isVisible) {
+            card.classList.add('visible');
+          }
+        });
+      }, 100);
+    }
+
+    // Fonction pour le carrousel des services
+    function initServicesCarousel() {
+      let currentIndex = 0;
+      const cards = document.querySelectorAll('.services-carousel .service-card');
+      const totalCards = cards.length;
+      
+      function updateCarousel() {
+        const offset = -currentIndex * (cards[0].offsetWidth + 24); // 24px is the gap
+        servicesCarousel.scrollTo({
+          left: offset,
+          behavior: 'smooth'
+        });
+        
+        // Update dots
+        dots.forEach((dot, index) => {
+          dot.classList.toggle('active', index === currentIndex);
+        });
+      }
+      
+      // Event listeners for buttons
+      prevBtn.addEventListener('click', () => {
+        currentIndex = (currentIndex - 1 + totalCards) % totalCards;
+        updateCarousel();
+      });
+      
+      nextBtn.addEventListener('click', () => {
+        currentIndex = (currentIndex + 1) % totalCards;
+        updateCarousel();
+      });
+      
+      // Event listeners for dots
+      dots.forEach((dot, index) => {
+        dot.addEventListener('click', () => {
+          currentIndex = index;
+          updateCarousel();
+        });
+      });
+      
+      // Auto-scroll (optional)
+      let autoScroll = setInterval(() => {
+        currentIndex = (currentIndex + 1) % totalCards;
+        updateCarousel();
+      }, 5000);
+      
+      // Pause auto-scroll on hover
+      servicesCarousel.addEventListener('mouseenter', () => {
+        clearInterval(autoScroll);
+      });
+      
+      servicesCarousel.addEventListener('mouseleave', () => {
+        autoScroll = setInterval(() => {
+          currentIndex = (currentIndex + 1) % totalCards;
+          updateCarousel();
+        }, 5000);
+      });
+    }
+
+    // Initialisation
+    renderPlants();
+    if (window.innerWidth <= 992) {
+      initServicesCarousel();
+    }
+
+    // Événements
+    searchInput.addEventListener('input', renderPlants);
+    categorySelect.addEventListener('change', renderPlants);
+    resetFiltersBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      categorySelect.value = '';
+      renderPlants();
+    });
+
+    // Navigation mobile
+    navToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      navToggle.innerHTML = navLinks.classList.contains('active') ? 
+        '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+    });
+
+    // Back to top button
+    window.addEventListener('scroll', () => {
+      if (window.pageYOffset > 300) {
+        backToTopBtn.classList.add('visible');
+      } else {
+        backToTopBtn.classList.remove('visible');
+      }
+      
+      // Header scroll effect
+      if (window.pageYOffset > 100) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+      
+      // Fade in elements on scroll
+      document.querySelectorAll('.fade-in').forEach(element => {
+        const elementTop = element.getBoundingClientRect().top;
+        const elementBottom = element.getBoundingClientRect().bottom;
+        const isVisible = (elementTop < window.innerHeight - 100) && (elementBottom > 0);
+        
+        if (isVisible) {
+          element.classList.add('visible');
+        }
+      });
+    });
+
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Formulaire de contact
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Merci pour votre message! Nous vous contacterons bientôt.');
+      contactForm.reset();
+    });
+
+    // Fermer le menu mobile en cliquant sur un lien
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        navToggle.innerHTML = '<i class="fas fa-bars"></i>';
+      });
+    });
+
+    // Reinitialize carousel on window resize
+    window.addEventListener('resize', () => {
+      if (window.innerWidth <= 992) {
+        initServicesCarousel();
+      }
+    });
+
+    // Initial fade in for elements in viewport on load
+    window.addEventListener('load', () => {
+      document.querySelectorAll('.fade-in').forEach(element => {
+        const elementTop = element.getBoundingClientRect().top;
+        const elementBottom = element.getBoundingClientRect().bottom;
+        const isVisible = (elementTop < window.innerHeight - 100) && (elementBottom > 0);
+        
+        if (isVisible) {
+          element.classList.add('visible');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
